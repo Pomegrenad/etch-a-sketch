@@ -1,5 +1,10 @@
 const container = document.querySelector("#container");
+const btn = document.querySelector("#btn");
 
+btn.onclick = () => {
+    let size = prompt("Input a grid size")
+
+};
 
 
 const createGrid = (a) => {
@@ -19,6 +24,7 @@ const createGrid = (a) => {
       container.appendChild(column);
     };
 };
+
 
 createGrid(16);
 
