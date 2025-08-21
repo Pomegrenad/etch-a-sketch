@@ -11,9 +11,15 @@ const createGrid = (a) => {
         let row = document.createElement("div");
         row.classList.add("row")
       column.appendChild(row);
+      row.addEventListener('mouseenter',()=>{
+     row.style.background = "blue";
+
+});
       };
       container.appendChild(column);
     };
 };
 
 createGrid(16);
+
+
