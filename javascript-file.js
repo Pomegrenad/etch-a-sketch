@@ -2,13 +2,18 @@ const container = document.querySelector("#container");
 
 
 
-const createGrid = (row, col) => {
+const createGrid = (a) => {
+    for(i=0; i< a; i++){
+      let  column = document.createElement("div");
+      column.classList.add("column");
 
-    for(i=0; i< (row*col); i++){
-      let squares = document.createElement("div");
-      squares.classList.add("squares");
-      container.appendChild(squares);
-    }
+      for(j=0; j< a; j++){
+        let row = document.createElement("div");
+        row.classList.add("row")
+      column.appendChild(row);
+      };
+      container.appendChild(column);
+    };
 };
 
-createGrid(16, 16);
+createGrid(16);
