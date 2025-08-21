@@ -1,9 +1,14 @@
 const container = document.querySelector("#container");
 
-container.appendChild(div);
 
-const createGrid = (a) => {
-    for(i=0; i<=256; i++){
-      const div = document.createElement("div");
+
+const createGrid = (row, col) => {
+
+    for(i=0; i< (row*col); i++){
+      let squares = document.createElement("div");
+      squares.classList.add("squares");
+      container.appendChild(squares);
     }
 };
+
+createGrid(16, 16);
